@@ -1,0 +1,358 @@
+[debug] [2026-01-30T17:36:49.525Z] ----------------------------------------------------------------------
+[debug] [2026-01-30T17:36:49.526Z] Command:       C:\Users\gurum\anaconda3\node.exe C:\Users\gurum\anaconda3\node_modules\firebase-tools\lib\bin\firebase.js hosting:channel:deploy preview
+[debug] [2026-01-30T17:36:49.527Z] CLI Version:   13.33.0
+[debug] [2026-01-30T17:36:49.528Z] Platform:      win32
+[debug] [2026-01-30T17:36:49.528Z] Node Version:  v18.12.1
+[debug] [2026-01-30T17:36:49.529Z] Time:          Fri Jan 30 2026 23:06:49 GMT+0530 (India Standard Time)
+[debug] [2026-01-30T17:36:49.530Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-01-30T17:36:49.804Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-30T17:36:49.807Z] > authorizing via signed-in user (shethrada@gmail.com)
+[debug] [2026-01-30T17:36:49.807Z] [iam] checking project siva-pavithra for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-01-30T17:36:49.808Z] Checked if tokens are valid: false, expires at: 1769781471267
+[debug] [2026-01-30T17:36:49.808Z] Checked if tokens are valid: false, expires at: 1769781471267
+[debug] [2026-01-30T17:36:49.809Z] > refreshing access token with scopes: []
+[debug] [2026-01-30T17:36:49.810Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-30T17:36:49.810Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-30T17:36:50.022Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-01-30T17:36:50.022Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-30T17:36:50.064Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions [none]
+[debug] [2026-01-30T17:36:50.064Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions x-goog-quota-user=projects/siva-pavithra
+[debug] [2026-01-30T17:36:50.064Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-01-30T17:36:51.670Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions 200
+[debug] [2026-01-30T17:36:51.670Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-01-30T17:36:51.670Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:51.671Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:51.671Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/siva-pavithra [none]
+[debug] [2026-01-30T17:36:52.087Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/siva-pavithra 200
+[debug] [2026-01-30T17:36:52.087Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/siva-pavithra {"projectId":"siva-pavithra","projectNumber":"1023797994330","displayName":"siva-pavithra","name":"projects/siva-pavithra","resources":{"hostingSite":"siva-pavithra"},"state":"ACTIVE","etag":"1_0d8a26b2-703f-4eab-ba9a-f03b1af1f9c7"}
+[debug] [2026-01-30T17:36:52.089Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:52.089Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:52.089Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels/preview [none]
+[debug] [2026-01-30T17:36:53.622Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels/preview 404
+[debug] [2026-01-30T17:36:53.622Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels/preview {"error":{"code":404,"message":"Requested entity was not found.","status":"NOT_FOUND"}}
+[debug] [2026-01-30T17:36:53.623Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:53.623Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:53.623Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels?channelId=preview [none]
+[debug] [2026-01-30T17:36:53.623Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels?channelId=preview {"ttl":"604800s"}
+[debug] [2026-01-30T17:36:55.322Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels?channelId=preview 200
+[debug] [2026-01-30T17:36:55.322Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels?channelId=preview {"name":"projects/siva-pavithra/sites/siva-pavithra/channels/preview","url":"https://siva-pavithra--preview-9dto9m40.web.app","createTime":"2026-01-30T17:36:55.722802424Z","updateTime":"2026-01-30T17:36:55.722802424Z","retainedReleaseCount":10,"expireTime":"2026-02-06T17:36:55.722802424Z"}
+[debug] [2026-01-30T17:36:55.322Z] [hosting] created new channnel for site siva-pavithra {"name":"projects/siva-pavithra/sites/siva-pavithra/channels/preview","url":"https://siva-pavithra--preview-9dto9m40.web.app","createTime":"2026-01-30T17:36:55.722802424Z","updateTime":"2026-01-30T17:36:55.722802424Z","retainedReleaseCount":10,"expireTime":"2026-02-06T17:36:55.722802424Z"}
+[info] +  hosting:channel: Channel preview has been created on site siva-pavithra. 
+[info] 
+[info] === Deploying to 'siva-pavithra'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-01-30T17:36:55.325Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:55.325Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:55.326Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions [none]
+[debug] [2026-01-30T17:36:55.326Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-01-30T17:36:57.332Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions 200
+[debug] [2026-01-30T17:36:57.332Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions {"name":"projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[siva-pavithra]: beginning deploy... 
+[info] i  hosting[siva-pavithra]: found 17 files in build 
+[debug] [2026-01-30T17:36:57.348Z] [hosting] uploading with 200 concurrency
+[debug] [2026-01-30T17:36:57.919Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:57.919Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:57.920Z] [hosting] hash cache [YnVpbGQ] stored for 17 files
+[debug] [2026-01-30T17:36:57.921Z] [hosting][hash queue][FINAL] {"max":553,"min":2,"avg":45.64705882352941,"active":0,"complete":17,"success":17,"errored":0,"retried":0,"total":17,"elapsed":558}
+[debug] [2026-01-30T17:36:57.921Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b:populateFiles [none]
+[debug] [2026-01-30T17:36:57.921Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b:populateFiles {"files":{"/robots.txt":"bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49","/manifest.json":"aff3449bdc238776f5d6d967f19ec491b36aed5fb7f23ccff6500736fd58494a","/logo512.png":"ee7e2f3fdb8209c4b6fd7bef6ba50d1b9dba30a25bb5c3126df057e1cb6f5331","/logo192.png":"3ee59515172ee198f3be375979df15ac5345183e656720a381b8872b2a39dc8b","/favicon.ico":"eae62e993eb980ec8a25058c39d5a51feab118bd2100c4deebb2a9c158ec11f9","/asset-manifest.json":"01b9a1e9512e245b97d4b93ba0a8554a2b7afe69f5255778bd02b3859735937d","/index.html":"f1d5018525b1749d9ce62f6e77d077755568c25650f63308c2fe2ce90d07f4dd","/static/js/main.e2d9768e.js.LICENSE.txt":"49d47dd8307ac4c7da5787e7d0df03f805c5e4a5fd7f05bb6248969d72edc6ce","/static/js/977.e4433766.chunk.js":"4400a0673d7cc518921817469adeabb37b080334b86f4537c82d479bd299ec09","/static/js/977.e4433766.chunk.js.LICENSE.txt":"7332d3ee95882432b7b57f483f0a6a24683c61fada81e68d96f838323818a976","/static/css/main.2a3ee7b0.css.map":"ca238e51fbab02daab3770ef7e36760cd846be170355d007e7c596d27723c46b","/static/css/main.2a3ee7b0.css":"abe7e7948446c2d9c78ab21b671d2de640193b8b6bc71a8479805d8aef2fe71a","/static/js/977.e4433766.chunk.js.map":"63e465456ed8083e220d7e1bff1e35149be61670c71b00b4462d093d1f03b66f","/static/js/455.a6c923ce.chunk.js":"03f8692d6d37aa4b3c3d681b586362d4731d9fe86be3bc0cb9a7513d30a6ff18","/static/js/455.a6c923ce.chunk.js.map":"8a971ecfe4aedad4e93e257fc11983abd7faffc21c7d821db8845ac8d0437232","/static/js/main.e2d9768e.js":"4bcae361dc8683608a3894e11e2830b2b7549074e2a9c3cfd73689928b89e266","/static/js/main.e2d9768e.js.map":"427727b3093fea150c6f02354688ed9094968c0613585dd76e5eaff775bf558c"}}
+[info] i  hosting: adding files to version [0/17] (0%) 
+[debug] [2026-01-30T17:36:59.478Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b:populateFiles 200
+[debug] [2026-01-30T17:36:59.479Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b:populateFiles {"uploadRequiredHashes":["01b9a1e9512e245b97d4b93ba0a8554a2b7afe69f5255778bd02b3859735937d","03f8692d6d37aa4b3c3d681b586362d4731d9fe86be3bc0cb9a7513d30a6ff18","49d47dd8307ac4c7da5787e7d0df03f805c5e4a5fd7f05bb6248969d72edc6ce","f1d5018525b1749d9ce62f6e77d077755568c25650f63308c2fe2ce90d07f4dd","4bcae361dc8683608a3894e11e2830b2b7549074e2a9c3cfd73689928b89e266","63e465456ed8083e220d7e1bff1e35149be61670c71b00b4462d093d1f03b66f","ca238e51fbab02daab3770ef7e36760cd846be170355d007e7c596d27723c46b","8a971ecfe4aedad4e93e257fc11983abd7faffc21c7d821db8845ac8d0437232","7332d3ee95882432b7b57f483f0a6a24683c61fada81e68d96f838323818a976","abe7e7948446c2d9c78ab21b671d2de640193b8b6bc71a8479805d8aef2fe71a","427727b3093fea150c6f02354688ed9094968c0613585dd76e5eaff775bf558c","4400a0673d7cc518921817469adeabb37b080334b86f4537c82d479bd299ec09"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files"}
+[debug] [2026-01-30T17:36:59.479Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.479Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.479Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.480Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.481Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:36:59.482Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/01b9a1e9512e245b97d4b93ba0a8554a2b7afe69f5255778bd02b3859735937d [none]
+[debug] [2026-01-30T17:36:59.482Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/01b9a1e9512e245b97d4b93ba0a8554a2b7afe69f5255778bd02b3859735937d [stream]
+[debug] [2026-01-30T17:36:59.485Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/03f8692d6d37aa4b3c3d681b586362d4731d9fe86be3bc0cb9a7513d30a6ff18 [none]
+[debug] [2026-01-30T17:36:59.485Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/03f8692d6d37aa4b3c3d681b586362d4731d9fe86be3bc0cb9a7513d30a6ff18 [stream]
+[debug] [2026-01-30T17:36:59.486Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/49d47dd8307ac4c7da5787e7d0df03f805c5e4a5fd7f05bb6248969d72edc6ce [none]
+[debug] [2026-01-30T17:36:59.486Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/49d47dd8307ac4c7da5787e7d0df03f805c5e4a5fd7f05bb6248969d72edc6ce [stream]
+[debug] [2026-01-30T17:36:59.487Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/f1d5018525b1749d9ce62f6e77d077755568c25650f63308c2fe2ce90d07f4dd [none]
+[debug] [2026-01-30T17:36:59.487Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/f1d5018525b1749d9ce62f6e77d077755568c25650f63308c2fe2ce90d07f4dd [stream]
+[debug] [2026-01-30T17:36:59.488Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4bcae361dc8683608a3894e11e2830b2b7549074e2a9c3cfd73689928b89e266 [none]
+[debug] [2026-01-30T17:36:59.488Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4bcae361dc8683608a3894e11e2830b2b7549074e2a9c3cfd73689928b89e266 [stream]
+[debug] [2026-01-30T17:36:59.489Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/63e465456ed8083e220d7e1bff1e35149be61670c71b00b4462d093d1f03b66f [none]
+[debug] [2026-01-30T17:36:59.489Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/63e465456ed8083e220d7e1bff1e35149be61670c71b00b4462d093d1f03b66f [stream]
+[debug] [2026-01-30T17:36:59.489Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/ca238e51fbab02daab3770ef7e36760cd846be170355d007e7c596d27723c46b [none]
+[debug] [2026-01-30T17:36:59.489Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/ca238e51fbab02daab3770ef7e36760cd846be170355d007e7c596d27723c46b [stream]
+[debug] [2026-01-30T17:36:59.490Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/8a971ecfe4aedad4e93e257fc11983abd7faffc21c7d821db8845ac8d0437232 [none]
+[debug] [2026-01-30T17:36:59.490Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/8a971ecfe4aedad4e93e257fc11983abd7faffc21c7d821db8845ac8d0437232 [stream]
+[debug] [2026-01-30T17:36:59.491Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/7332d3ee95882432b7b57f483f0a6a24683c61fada81e68d96f838323818a976 [none]
+[debug] [2026-01-30T17:36:59.491Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/7332d3ee95882432b7b57f483f0a6a24683c61fada81e68d96f838323818a976 [stream]
+[debug] [2026-01-30T17:36:59.493Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/abe7e7948446c2d9c78ab21b671d2de640193b8b6bc71a8479805d8aef2fe71a [none]
+[debug] [2026-01-30T17:36:59.493Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/abe7e7948446c2d9c78ab21b671d2de640193b8b6bc71a8479805d8aef2fe71a [stream]
+[debug] [2026-01-30T17:36:59.496Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/427727b3093fea150c6f02354688ed9094968c0613585dd76e5eaff775bf558c [none]
+[debug] [2026-01-30T17:36:59.496Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/427727b3093fea150c6f02354688ed9094968c0613585dd76e5eaff775bf558c [stream]
+[debug] [2026-01-30T17:36:59.497Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4400a0673d7cc518921817469adeabb37b080334b86f4537c82d479bd299ec09 [none]
+[debug] [2026-01-30T17:36:59.497Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4400a0673d7cc518921817469adeabb37b080334b86f4537c82d479bd299ec09 [stream]
+[debug] [2026-01-30T17:36:59.498Z] [hosting][populate queue][FINAL] {"max":1562,"min":1562,"avg":1562,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":1579}
+[debug] [2026-01-30T17:36:59.498Z] [hosting] uploads queued: 12
+[debug] [2026-01-30T17:37:00.676Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/ca238e51fbab02daab3770ef7e36760cd846be170355d007e7c596d27723c46b 200
+[debug] [2026-01-30T17:37:00.676Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/ca238e51fbab02daab3770ef7e36760cd846be170355d007e7c596d27723c46b [stream]
+[debug] [2026-01-30T17:37:00.755Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/7332d3ee95882432b7b57f483f0a6a24683c61fada81e68d96f838323818a976 200
+[debug] [2026-01-30T17:37:00.755Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/7332d3ee95882432b7b57f483f0a6a24683c61fada81e68d96f838323818a976 [stream]
+[debug] [2026-01-30T17:37:00.760Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4400a0673d7cc518921817469adeabb37b080334b86f4537c82d479bd299ec09 200
+[debug] [2026-01-30T17:37:00.761Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4400a0673d7cc518921817469adeabb37b080334b86f4537c82d479bd299ec09 [stream]
+[debug] [2026-01-30T17:37:00.825Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/63e465456ed8083e220d7e1bff1e35149be61670c71b00b4462d093d1f03b66f 200
+[debug] [2026-01-30T17:37:00.825Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/63e465456ed8083e220d7e1bff1e35149be61670c71b00b4462d093d1f03b66f [stream]
+[debug] [2026-01-30T17:37:00.830Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/49d47dd8307ac4c7da5787e7d0df03f805c5e4a5fd7f05bb6248969d72edc6ce 200
+[debug] [2026-01-30T17:37:00.830Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/49d47dd8307ac4c7da5787e7d0df03f805c5e4a5fd7f05bb6248969d72edc6ce [stream]
+[debug] [2026-01-30T17:37:00.835Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4bcae361dc8683608a3894e11e2830b2b7549074e2a9c3cfd73689928b89e266 200
+[debug] [2026-01-30T17:37:00.835Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/4bcae361dc8683608a3894e11e2830b2b7549074e2a9c3cfd73689928b89e266 [stream]
+[debug] [2026-01-30T17:37:00.857Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/01b9a1e9512e245b97d4b93ba0a8554a2b7afe69f5255778bd02b3859735937d 200
+[debug] [2026-01-30T17:37:00.857Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/01b9a1e9512e245b97d4b93ba0a8554a2b7afe69f5255778bd02b3859735937d [stream]
+[debug] [2026-01-30T17:37:00.968Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/abe7e7948446c2d9c78ab21b671d2de640193b8b6bc71a8479805d8aef2fe71a 200
+[debug] [2026-01-30T17:37:00.968Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/abe7e7948446c2d9c78ab21b671d2de640193b8b6bc71a8479805d8aef2fe71a [stream]
+[debug] [2026-01-30T17:37:00.976Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/03f8692d6d37aa4b3c3d681b586362d4731d9fe86be3bc0cb9a7513d30a6ff18 200
+[debug] [2026-01-30T17:37:00.976Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/03f8692d6d37aa4b3c3d681b586362d4731d9fe86be3bc0cb9a7513d30a6ff18 [stream]
+[debug] [2026-01-30T17:37:00.987Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/8a971ecfe4aedad4e93e257fc11983abd7faffc21c7d821db8845ac8d0437232 200
+[debug] [2026-01-30T17:37:00.987Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/8a971ecfe4aedad4e93e257fc11983abd7faffc21c7d821db8845ac8d0437232 [stream]
+[debug] [2026-01-30T17:37:01.275Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/f1d5018525b1749d9ce62f6e77d077755568c25650f63308c2fe2ce90d07f4dd 200
+[debug] [2026-01-30T17:37:01.275Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/f1d5018525b1749d9ce62f6e77d077755568c25650f63308c2fe2ce90d07f4dd [stream]
+[info] i  hosting: uploading new files [11/12] (91%) 
+[debug] [2026-01-30T17:37:01.610Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/427727b3093fea150c6f02354688ed9094968c0613585dd76e5eaff775bf558c 200
+[debug] [2026-01-30T17:37:01.610Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/2015537e1ef4176b/files/427727b3093fea150c6f02354688ed9094968c0613585dd76e5eaff775bf558c [stream]
+[debug] [2026-01-30T17:37:01.610Z] [hosting][upload queue][FINAL] {"max":2129,"min":1196,"avg":1466.3333333333333,"active":0,"complete":12,"success":12,"errored":0,"retried":0,"total":12,"elapsed":2131}
+[info] i  hosting: upload complete 
+[info] +  hosting[siva-pavithra]: file upload complete 
+[debug] [2026-01-30T17:37:01.610Z] [hosting] deploy completed after 4276ms
+[debug] [2026-01-30T17:37:01.610Z] [
+  {
+    "config": {
+      "public": "build",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "site": "siva-pavithra"
+    },
+    "version": "projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b"
+  }
+]
+[info] i  hosting[siva-pavithra]: finalizing version... 
+[debug] [2026-01-30T17:37:01.612Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:01.612Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:01.612Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/2015537e1ef4176b updateMask=status%2Cconfig
+[debug] [2026-01-30T17:37:01.613Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/2015537e1ef4176b {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]}}
+[debug] [2026-01-30T17:37:03.200Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/2015537e1ef4176b 200
+[debug] [2026-01-30T17:37:03.200Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/2015537e1ef4176b {"name":"projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T17:36:57.432928Z","createUser":{"email":"shethrada@gmail.com"},"finalizeTime":"2026-01-30T17:37:03.614612Z","finalizeUser":{"email":"shethrada@gmail.com"}}
+[debug] [2026-01-30T17:37:03.200Z] [hosting] finalized version for siva-pavithra:[object Object]
+[info] +  hosting[siva-pavithra]: version finalized 
+[info] i  hosting[siva-pavithra]: releasing new version... 
+[debug] [2026-01-30T17:37:03.201Z] [hosting] releasing to channel: preview
+[debug] [2026-01-30T17:37:03.201Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:03.201Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:03.201Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/preview/releases versionName=projects%2F1023797994330%2Fsites%2Fsiva-pavithra%2Fversions%2F2015537e1ef4176b
+[debug] [2026-01-30T17:37:03.201Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/preview/releases {}
+[debug] [2026-01-30T17:37:04.847Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/preview/releases 200
+[debug] [2026-01-30T17:37:04.847Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/preview/releases {"name":"projects/1023797994330/sites/siva-pavithra/channels/preview/releases/1769794624719000","version":{"name":"projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T17:36:57.432928Z","createUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"},"finalizeTime":"2026-01-30T17:37:03.614612Z","finalizeUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}},"type":"DEPLOY","releaseTime":"2026-01-30T17:37:04.719Z","releaseUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}}
+[debug] [2026-01-30T17:37:04.847Z] [hosting] release: {"name":"projects/1023797994330/sites/siva-pavithra/channels/preview/releases/1769794624719000","version":{"name":"projects/1023797994330/sites/siva-pavithra/versions/2015537e1ef4176b","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T17:36:57.432928Z","createUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"},"finalizeTime":"2026-01-30T17:37:03.614612Z","finalizeUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}},"type":"DEPLOY","releaseTime":"2026-01-30T17:37:04.719Z","releaseUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}}
+[info] +  hosting[siva-pavithra]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/siva-pavithra/overview
+[info] Hosting URL: https://siva-pavithra.web.app
+[debug] [2026-01-30T17:37:04.968Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:04.968Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:04.968Z] >>> [apiv2][query] GET https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config [none]
+[debug] [2026-01-30T17:37:05.351Z] <<< [apiv2][status] GET https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config 404
+[debug] [2026-01-30T17:37:05.352Z] <<< [apiv2][body] GET https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config {"error":{"code":404,"message":"CONFIGURATION_NOT_FOUND","status":"NOT_FOUND"}}
+[warn] !  hosting:channel: Unable to add channel domain to Firebase Auth. Visit the Firebase Console at https://console.firebase.google.com/project/siva-pavithra/authentication/providers
+
+ 
+[debug] [2026-01-30T17:37:05.379Z] [hosting] unable to add auth domain Request to https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config had HTTP Error: 404, CONFIGURATION_NOT_FOUND {"name":"FirebaseError","children":[],"context":{"body":{"error":{"code":404,"message":"CONFIGURATION_NOT_FOUND","status":"NOT_FOUND"}},"response":{"statusCode":404}},"exit":1,"message":"Request to https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config had HTTP Error: 404, CONFIGURATION_NOT_FOUND","status":404}
+[debug] [2026-01-30T17:37:05.380Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:05.380Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:05.380Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels pageToken=&pageSize=10
+[debug] [2026-01-30T17:37:06.862Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels 200
+[debug] [2026-01-30T17:37:06.862Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/siva-pavithra/sites/siva-pavithra/channels {"channels":[{"name":"projects/siva-pavithra/sites/siva-pavithra/channels/preview","url":"https://siva-pavithra--preview-9dto9m40.web.app","release":{"name":"projects/siva-pavithra/sites/siva-pavithra/channels/preview/releases/1769794624719000","version":{"name":"projects/siva-pavithra/sites/siva-pavithra/versions/2015537e1ef4176b","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T17:36:57.432928Z","createUser":{"email":"shethrada@gmail.com"},"finalizeTime":"2026-01-30T17:37:03.614612Z","finalizeUser":{"email":"shethrada@gmail.com"}},"type":"DEPLOY","releaseTime":"2026-01-30T17:37:04.719Z","releaseUser":{"email":"shethrada@gmail.com"}},"createTime":"2026-01-30T17:36:55.722802424Z","updateTime":"2026-01-30T17:37:04.719Z","retainedReleaseCount":10,"expireTime":"2026-02-06T17:36:55.722802424Z"},{"name":"projects/siva-pavithra/sites/siva-pavithra/channels/live","url":"https://siva-pavithra.web.app","release":{"name":"projects/siva-pavithra/sites/siva-pavithra/channels/live/releases/1769777882139000","version":{"name":"projects/siva-pavithra/sites/siva-pavithra/versions/61674b1821b60145","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T12:57:55.904380Z","createUser":{"email":"shethrada@gmail.com"},"finalizeTime":"2026-01-30T12:58:00.985277Z","finalizeUser":{"email":"shethrada@gmail.com"},"fileCount":"7","versionBytes":"19294"},"type":"DEPLOY","releaseTime":"2026-01-30T12:58:02.139Z","releaseUser":{"email":"shethrada@gmail.com"}},"createTime":"2026-01-30T12:53:59.826730847Z","updateTime":"2026-01-30T12:58:02.139Z","retainedReleaseCount":2147483647}]}
+[debug] [2026-01-30T17:37:06.863Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:06.863Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:37:06.863Z] >>> [apiv2][query] GET https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config [none]
+[debug] [2026-01-30T17:37:07.245Z] <<< [apiv2][status] GET https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config 404
+[debug] [2026-01-30T17:37:07.245Z] <<< [apiv2][body] GET https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config {"error":{"code":404,"message":"CONFIGURATION_NOT_FOUND","status":"NOT_FOUND"}}
+[warn] !  hosting:channel: Unable to sync Firebase Auth state. 
+[debug] [2026-01-30T17:37:07.245Z] [hosting] unable to sync auth domain Request to https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config had HTTP Error: 404, CONFIGURATION_NOT_FOUND {"name":"FirebaseError","children":[],"context":{"body":{"error":{"code":404,"message":"CONFIGURATION_NOT_FOUND","status":"NOT_FOUND"}},"response":{"statusCode":404}},"exit":1,"message":"Request to https://identitytoolkit.googleapis.com/admin/v2/projects/siva-pavithra/config had HTTP Error: 404, CONFIGURATION_NOT_FOUND","status":404}
+[info] 
+[info] +  hosting:channel: Channel URL (siva-pavithra): https://siva-pavithra--preview-9dto9m40.web.app [expires 2026-02-06 23:06:55] 
+[debug] [2026-01-30T17:54:00.665Z] ----------------------------------------------------------------------
+[debug] [2026-01-30T17:54:00.666Z] Command:       C:\Users\gurum\anaconda3\node.exe C:\Users\gurum\anaconda3\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting
+[debug] [2026-01-30T17:54:00.667Z] CLI Version:   13.33.0
+[debug] [2026-01-30T17:54:00.667Z] Platform:      win32
+[debug] [2026-01-30T17:54:00.667Z] Node Version:  v18.12.1
+[debug] [2026-01-30T17:54:00.668Z] Time:          Fri Jan 30 2026 23:24:00 GMT+0530 (India Standard Time)
+[debug] [2026-01-30T17:54:00.668Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-01-30T17:54:00.850Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-30T17:54:00.851Z] > authorizing via signed-in user (shethrada@gmail.com)
+[debug] [2026-01-30T17:54:00.851Z] [iam] checking project siva-pavithra for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-01-30T17:54:00.853Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:00.853Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:00.854Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions [none]
+[debug] [2026-01-30T17:54:00.854Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions x-goog-quota-user=projects/siva-pavithra
+[debug] [2026-01-30T17:54:00.854Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-01-30T17:54:02.554Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions 200
+[debug] [2026-01-30T17:54:02.554Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/siva-pavithra:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-01-30T17:54:02.555Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:02.555Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:02.555Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/siva-pavithra [none]
+[debug] [2026-01-30T17:54:03.166Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/siva-pavithra 200
+[debug] [2026-01-30T17:54:03.167Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/siva-pavithra {"projectId":"siva-pavithra","projectNumber":"1023797994330","displayName":"siva-pavithra","name":"projects/siva-pavithra","resources":{"hostingSite":"siva-pavithra"},"state":"ACTIVE","etag":"1_0d8a26b2-703f-4eab-ba9a-f03b1af1f9c7"}
+[info] 
+[info] === Deploying to 'siva-pavithra'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-01-30T17:54:03.171Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:03.171Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:03.172Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions [none]
+[debug] [2026-01-30T17:54:03.172Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-01-30T17:54:05.031Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions 200
+[debug] [2026-01-30T17:54:05.032Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions {"name":"projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[siva-pavithra]: beginning deploy... 
+[info] i  hosting[siva-pavithra]: found 20 files in build 
+[debug] [2026-01-30T17:54:05.050Z] [hosting] uploading with 200 concurrency
+[debug] [2026-01-30T17:54:05.595Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:05.595Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:05.596Z] [hosting] hash cache [YnVpbGQ] stored for 20 files
+[debug] [2026-01-30T17:54:05.596Z] [hosting][hash queue][FINAL] {"max":540,"min":4,"avg":61.05,"active":0,"complete":20,"success":20,"errored":0,"retried":0,"total":20,"elapsed":545}
+[debug] [2026-01-30T17:54:05.596Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd:populateFiles [none]
+[debug] [2026-01-30T17:54:05.596Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd:populateFiles {"files":{"/robots.txt":"bfe106a3fb878dc83461c86818bf74fc1bdc7f28538ba613cd3e775516ce8b49","/manifest.json":"aff3449bdc238776f5d6d967f19ec491b36aed5fb7f23ccff6500736fd58494a","/logo512.png":"ee7e2f3fdb8209c4b6fd7bef6ba50d1b9dba30a25bb5c3126df057e1cb6f5331","/logo192.png":"3ee59515172ee198f3be375979df15ac5345183e656720a381b8872b2a39dc8b","/favicon.ico":"eae62e993eb980ec8a25058c39d5a51feab118bd2100c4deebb2a9c158ec11f9","/asset-manifest.json":"690b7f7fc069ecd4d2186a73a88d1a4b384f45968bfd3ee4914bb377587e1c9e","/index.html":"6cf737ad5cdf96b3eedb4e9a9afa328c7710feef6b55a699b19c1a38ae92b097","/static/js/main.c4519b9b.js.LICENSE.txt":"49d47dd8307ac4c7da5787e7d0df03f805c5e4a5fd7f05bb6248969d72edc6ce","/static/js/977.e4433766.chunk.js":"4400a0673d7cc518921817469adeabb37b080334b86f4537c82d479bd299ec09","/static/css/main.c0c021ec.css.map":"3110a14f60073461db4bdec2b7f65810569d029aa4036fcf04696054f395da33","/static/js/977.e4433766.chunk.js.LICENSE.txt":"7332d3ee95882432b7b57f483f0a6a24683c61fada81e68d96f838323818a976","/static/css/main.c0c021ec.css":"865b61c5dbdce6b9d380286fba26004fac7d8436a42d2b6b6230ad8f794e1918","/static/js/977.e4433766.chunk.js.map":"63e465456ed8083e220d7e1bff1e35149be61670c71b00b4462d093d1f03b66f","/static/js/455.a6c923ce.chunk.js":"03f8692d6d37aa4b3c3d681b586362d4731d9fe86be3bc0cb9a7513d30a6ff18","/assets/foundation-bg.jpeg":"c2dbc8fd315be3dafd6f4866a7667d0e2dd93be05459b6208cda209f73a89067","/static/js/455.a6c923ce.chunk.js.map":"8a971ecfe4aedad4e93e257fc11983abd7faffc21c7d821db8845ac8d0437232","/static/js/main.c4519b9b.js":"26e31c124665475b5808055d164c8baa529c20d75ef0e418ddab0b8a327c68a2","/assets/front-label.png":"6171a3dba761e841ec7a1a3e03b00bafaed22b1c827c540ac2d4559d3e3a962c","/assets/back-label.png":"e51e202996f383bc8864d2d9308f9fd4544088e201911bc68978e2d693ed1af4","/static/js/main.c4519b9b.js.map":"02a43230dd4472e6264331de290ce2900859e6246859dafbf0e15148a2145f5b"}}
+[info] i  hosting: adding files to version [0/20] (0%) 
+[debug] [2026-01-30T17:54:07.165Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd:populateFiles 200
+[debug] [2026-01-30T17:54:07.165Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd:populateFiles {"uploadRequiredHashes":["6171a3dba761e841ec7a1a3e03b00bafaed22b1c827c540ac2d4559d3e3a962c","26e31c124665475b5808055d164c8baa529c20d75ef0e418ddab0b8a327c68a2","865b61c5dbdce6b9d380286fba26004fac7d8436a42d2b6b6230ad8f794e1918","6cf737ad5cdf96b3eedb4e9a9afa328c7710feef6b55a699b19c1a38ae92b097","02a43230dd4472e6264331de290ce2900859e6246859dafbf0e15148a2145f5b","e51e202996f383bc8864d2d9308f9fd4544088e201911bc68978e2d693ed1af4","c2dbc8fd315be3dafd6f4866a7667d0e2dd93be05459b6208cda209f73a89067","690b7f7fc069ecd4d2186a73a88d1a4b384f45968bfd3ee4914bb377587e1c9e","3110a14f60073461db4bdec2b7f65810569d029aa4036fcf04696054f395da33"],"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files"}
+[debug] [2026-01-30T17:54:07.166Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.166Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.166Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.166Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.166Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.166Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.167Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.168Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.168Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.168Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.168Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:07.168Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6171a3dba761e841ec7a1a3e03b00bafaed22b1c827c540ac2d4559d3e3a962c [none]
+[debug] [2026-01-30T17:54:07.168Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6171a3dba761e841ec7a1a3e03b00bafaed22b1c827c540ac2d4559d3e3a962c [stream]
+[debug] [2026-01-30T17:54:07.169Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/26e31c124665475b5808055d164c8baa529c20d75ef0e418ddab0b8a327c68a2 [none]
+[debug] [2026-01-30T17:54:07.169Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/26e31c124665475b5808055d164c8baa529c20d75ef0e418ddab0b8a327c68a2 [stream]
+[debug] [2026-01-30T17:54:07.170Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/865b61c5dbdce6b9d380286fba26004fac7d8436a42d2b6b6230ad8f794e1918 [none]
+[debug] [2026-01-30T17:54:07.170Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/865b61c5dbdce6b9d380286fba26004fac7d8436a42d2b6b6230ad8f794e1918 [stream]
+[debug] [2026-01-30T17:54:07.171Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6cf737ad5cdf96b3eedb4e9a9afa328c7710feef6b55a699b19c1a38ae92b097 [none]
+[debug] [2026-01-30T17:54:07.171Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6cf737ad5cdf96b3eedb4e9a9afa328c7710feef6b55a699b19c1a38ae92b097 [stream]
+[debug] [2026-01-30T17:54:07.172Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/02a43230dd4472e6264331de290ce2900859e6246859dafbf0e15148a2145f5b [none]
+[debug] [2026-01-30T17:54:07.172Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/02a43230dd4472e6264331de290ce2900859e6246859dafbf0e15148a2145f5b [stream]
+[debug] [2026-01-30T17:54:07.173Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/e51e202996f383bc8864d2d9308f9fd4544088e201911bc68978e2d693ed1af4 [none]
+[debug] [2026-01-30T17:54:07.173Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/e51e202996f383bc8864d2d9308f9fd4544088e201911bc68978e2d693ed1af4 [stream]
+[debug] [2026-01-30T17:54:07.174Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/c2dbc8fd315be3dafd6f4866a7667d0e2dd93be05459b6208cda209f73a89067 [none]
+[debug] [2026-01-30T17:54:07.174Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/c2dbc8fd315be3dafd6f4866a7667d0e2dd93be05459b6208cda209f73a89067 [stream]
+[debug] [2026-01-30T17:54:07.175Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/690b7f7fc069ecd4d2186a73a88d1a4b384f45968bfd3ee4914bb377587e1c9e [none]
+[debug] [2026-01-30T17:54:07.175Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/690b7f7fc069ecd4d2186a73a88d1a4b384f45968bfd3ee4914bb377587e1c9e [stream]
+[debug] [2026-01-30T17:54:07.176Z] >>> [apiv2][query] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/3110a14f60073461db4bdec2b7f65810569d029aa4036fcf04696054f395da33 [none]
+[debug] [2026-01-30T17:54:07.176Z] >>> [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/3110a14f60073461db4bdec2b7f65810569d029aa4036fcf04696054f395da33 [stream]
+[debug] [2026-01-30T17:54:07.177Z] [hosting][populate queue][FINAL] {"max":1573,"min":1573,"avg":1573,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":1582}
+[debug] [2026-01-30T17:54:07.177Z] [hosting] uploads queued: 9
+[debug] [2026-01-30T17:54:08.358Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/3110a14f60073461db4bdec2b7f65810569d029aa4036fcf04696054f395da33 200
+[debug] [2026-01-30T17:54:08.358Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/3110a14f60073461db4bdec2b7f65810569d029aa4036fcf04696054f395da33 [stream]
+[debug] [2026-01-30T17:54:08.395Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/865b61c5dbdce6b9d380286fba26004fac7d8436a42d2b6b6230ad8f794e1918 200
+[debug] [2026-01-30T17:54:08.395Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/865b61c5dbdce6b9d380286fba26004fac7d8436a42d2b6b6230ad8f794e1918 [stream]
+[debug] [2026-01-30T17:54:08.402Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/c2dbc8fd315be3dafd6f4866a7667d0e2dd93be05459b6208cda209f73a89067 200
+[debug] [2026-01-30T17:54:08.402Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/c2dbc8fd315be3dafd6f4866a7667d0e2dd93be05459b6208cda209f73a89067 [stream]
+[debug] [2026-01-30T17:54:08.663Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/690b7f7fc069ecd4d2186a73a88d1a4b384f45968bfd3ee4914bb377587e1c9e 200
+[debug] [2026-01-30T17:54:08.663Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/690b7f7fc069ecd4d2186a73a88d1a4b384f45968bfd3ee4914bb377587e1c9e [stream]
+[debug] [2026-01-30T17:54:08.734Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/26e31c124665475b5808055d164c8baa529c20d75ef0e418ddab0b8a327c68a2 200
+[debug] [2026-01-30T17:54:08.734Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/26e31c124665475b5808055d164c8baa529c20d75ef0e418ddab0b8a327c68a2 [stream]
+[debug] [2026-01-30T17:54:08.812Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/02a43230dd4472e6264331de290ce2900859e6246859dafbf0e15148a2145f5b 200
+[debug] [2026-01-30T17:54:08.812Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/02a43230dd4472e6264331de290ce2900859e6246859dafbf0e15148a2145f5b [stream]
+[debug] [2026-01-30T17:54:08.887Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6cf737ad5cdf96b3eedb4e9a9afa328c7710feef6b55a699b19c1a38ae92b097 200
+[debug] [2026-01-30T17:54:08.887Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6cf737ad5cdf96b3eedb4e9a9afa328c7710feef6b55a699b19c1a38ae92b097 [stream]
+[info] i  hosting: uploading new files [7/9] (77%) 
+[debug] [2026-01-30T17:54:09.837Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6171a3dba761e841ec7a1a3e03b00bafaed22b1c827c540ac2d4559d3e3a962c 200
+[debug] [2026-01-30T17:54:09.837Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/6171a3dba761e841ec7a1a3e03b00bafaed22b1c827c540ac2d4559d3e3a962c [stream]
+[debug] [2026-01-30T17:54:10.283Z] <<< [apiv2][status] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/e51e202996f383bc8864d2d9308f9fd4544088e201911bc68978e2d693ed1af4 200
+[debug] [2026-01-30T17:54:10.283Z] <<< [apiv2][body] POST https://upload-firebasehosting.googleapis.com/upload/sites/siva-pavithra/versions/92185bcb24e501dd/files/e51e202996f383bc8864d2d9308f9fd4544088e201911bc68978e2d693ed1af4 [stream]
+[debug] [2026-01-30T17:54:10.283Z] [hosting][upload queue][FINAL] {"max":3116,"min":1191,"avg":1763.6666666666667,"active":0,"complete":9,"success":9,"errored":0,"retried":0,"total":9,"elapsed":3118}
+[info] i  hosting: upload complete 
+[info] +  hosting[siva-pavithra]: file upload complete 
+[debug] [2026-01-30T17:54:10.283Z] [hosting] deploy completed after 5248ms
+[debug] [2026-01-30T17:54:10.284Z] [
+  {
+    "config": {
+      "public": "build",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "rewrites": [
+        {
+          "source": "**",
+          "destination": "/index.html"
+        }
+      ],
+      "site": "siva-pavithra"
+    },
+    "version": "projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd"
+  }
+]
+[info] i  hosting[siva-pavithra]: finalizing version... 
+[debug] [2026-01-30T17:54:10.285Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:10.285Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:10.286Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/92185bcb24e501dd updateMask=status%2Cconfig
+[debug] [2026-01-30T17:54:10.286Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/92185bcb24e501dd {"status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]}}
+[debug] [2026-01-30T17:54:11.869Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/92185bcb24e501dd 200
+[debug] [2026-01-30T17:54:11.869Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/versions/92185bcb24e501dd {"name":"projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T17:54:05.273683Z","createUser":{"email":"shethrada@gmail.com"},"finalizeTime":"2026-01-30T17:54:12.308012Z","finalizeUser":{"email":"shethrada@gmail.com"}}
+[debug] [2026-01-30T17:54:11.870Z] [hosting] finalized version for siva-pavithra:[object Object]
+[info] +  hosting[siva-pavithra]: version finalized 
+[info] i  hosting[siva-pavithra]: releasing new version... 
+[debug] [2026-01-30T17:54:11.870Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:11.870Z] Checked if tokens are valid: true, expires at: 1769798209023
+[debug] [2026-01-30T17:54:11.870Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/live/releases versionName=projects%2F1023797994330%2Fsites%2Fsiva-pavithra%2Fversions%2F92185bcb24e501dd
+[debug] [2026-01-30T17:54:11.870Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/live/releases {}
+[debug] [2026-01-30T17:54:13.459Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/live/releases 200
+[debug] [2026-01-30T17:54:13.459Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/siva-pavithra/channels/live/releases {"name":"projects/1023797994330/sites/siva-pavithra/channels/live/releases/1769795653347000","version":{"name":"projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T17:54:05.273683Z","createUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"},"finalizeTime":"2026-01-30T17:54:12.308012Z","finalizeUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}},"type":"DEPLOY","releaseTime":"2026-01-30T17:54:13.347Z","releaseUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}}
+[debug] [2026-01-30T17:54:13.459Z] [hosting] release: {"name":"projects/1023797994330/sites/siva-pavithra/channels/live/releases/1769795653347000","version":{"name":"projects/1023797994330/sites/siva-pavithra/versions/92185bcb24e501dd","status":"FINALIZED","config":{"rewrites":[{"glob":"**","path":"/index.html"}]},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-01-30T17:54:05.273683Z","createUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"},"finalizeTime":"2026-01-30T17:54:12.308012Z","finalizeUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}},"type":"DEPLOY","releaseTime":"2026-01-30T17:54:13.347Z","releaseUser":{"email":"shethrada@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLiT32ZdoCaXeUTgLlseyBn9jBiRqoqkBAitO7NrN9eRwfVJIc"}}
+[info] +  hosting[siva-pavithra]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/siva-pavithra/overview
+[info] Hosting URL: https://siva-pavithra.web.app
